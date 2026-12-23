@@ -1,0 +1,37 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/2h-baaaxe0o-i.js"
+3:I[76120,["$2"],"default"]
+4:I[29914,["$2"],"default"]
+c:I[51567,["$2"],"OutletBoundary"]
+d:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[51567,["$2"],"$11"]
+13:"MetadataBoundary"
+14:I[51567,["$2"],"$13"]
+:HL["/_next/static/chunks/3o7vfmcduvp3w.css","style"]
+6:X
+6:C
+7:X
+7:300
+7:C
+a:X
+a:C
+10:X
+10:C
+b:[["children",{"s":"__PAGE__","h":114850,"d":{"r":["$","$1","c",{"children":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:props:children:0:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":"$0:t:t:d:r:props:children:1:props:children:props:children:0:props:notFound:0:1:props:children:props:children:1:props:style","children":404}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:props:children:0:props:notFound:0:1:props:children:props:children:2:props:style","children":["$","h2",null,{"style":"$0:t:t:d:r:props:children:1:props:children:props:children:0:props:notFound:0:1:props:children:props:children:2:props:children:props:style","children":"This page could not be found."}]}]]}]}]],null,["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":"$@f","v":"$10","s":"$7"}}]]
+8:[["children",{"s":"/_not-found","h":114786,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$a","s":"$7"},"c":"$Qb"}]]
+18:X
+18:C
+1b:X
+1b:C
+0:{"t":{"t":{"s":"","h":114770,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3o7vfmcduvp3w.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/01ypuenfsibr3.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2ka8_ycf212bl.js","async":true}]],["$","html",null,{"lang":"pt-BR","className":"ZchNNa_variable Q7VhVq_variable antialiased","children":["$","body",null,{"children":[["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],""]}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff"}],["$","meta","3",{"name":"color-scheme","content":"light"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Criação de Sites e Landing Pages para Pequenos Negócios | Veltrix"}],["$","meta","1",{"name":"description","content":"Landing pages, sites, cardápios digitais e sistemas para pequenos negócios. Escopo, prazo e preço por escrito antes de começar."}],["$","link","2",{"rel":"canonical","href":"http://localhost:3100"}],["$","meta","3",{"property":"og:title","content":"Criação de Sites e Landing Pages para Pequenos Negócios | Veltrix"}],["$","meta","4",{"property":"og:description","content":"Landing pages, sites, cardápios digitais e sistemas para pequenos negócios. Escopo, prazo e preço por escrito antes de começar."}],["$","meta","5",{"property":"og:url","content":"http://localhost:3100"}],["$","meta","6",{"property":"og:site_name","content":"Veltrix"}],["$","meta","7",{"property":"og:locale","content":"pt_BR"}],["$","meta","8",{"property":"og:image","content":"http://localhost:3100/opengraph-image?d364c3fb273b3ac4"}],["$","meta","9",{"property":"og:image:type","content":"image/png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Veltrix: sites e sistemas para o seu negócio"}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"Criação de Sites e Landing Pages para Pequenos Negócios | Veltrix"}],["$","meta","16",{"name":"twitter:description","content":"Landing pages, sites, cardápios digitais e sistemas para pequenos negócios. Escopo, prazo e preço por escrito antes de começar."}],["$","meta","17",{"name":"twitter:image","content":"http://localhost:3100/opengraph-image?d364c3fb273b3ac4"}],["$","meta","18",{"name":"twitter:image:alt","content":"Veltrix: sites e sistemas para o seu negócio"}],["$","meta","19",{"name":"twitter:image:type","content":"image/png"}],["$","meta","20",{"name":"twitter:image:width","content":"1200"}],["$","meta","21",{"name":"twitter:image:height","content":"630"}],["$","link","22",{"rel":"icon","href":"/icon.svg?icon.3fdvny86bt790.svg","sizes":"any","type":"image/svg+xml"}],"$L15"]}]}],null]}],"$L16"]}],"p":"$@17","v":"$18","s":"$7"}},"u":"$@19","a":"$@1a","b":"ptyc98HC2YBDHGF7FON1N","r":"$1b"}
+1c:I[66030,["$2"],"IconMark"]
+e:null
+15:["$","$L1c","23",{}]
+16:["$","meta",null,{"name":"next-size-adjust","content":""}]
+19:false
+1a:[]
+9:"$undefined"
+5:"$undefined"
+17:"$undefined"
+f:"$undefined"

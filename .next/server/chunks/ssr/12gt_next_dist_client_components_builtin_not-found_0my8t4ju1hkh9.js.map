@@ -1,0 +1,9 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 45}, "map": {"version":3,"sources":["../../../../node_modules/.pnpm/next%4016.5.3_%40babel%2Bcore%407.29.21_%40opentelemetry%2Bapi%401.9.1_%40playwright%2Btest%401.66.1_%40types_3ff37c98d8e97aa24a09021f370ea7da/node_modules/next/src/client/components/builtin/not-found.tsx"],"sourcesContent":["import { HTTPAccessErrorFallback } from '../http-access-fallback/error-fallback'\n\nexport default function NotFound() {\n  return (\n    <HTTPAccessErrorFallback\n      status={404}\n      message=\"This page could not be found.\"\n    />\n  )\n}\n"],"names":["NotFound","HTTPAccessErrorFallback","status","message"],"mappings":"yEAEA,UAAA,qCAAwBA,0BAFgB,CAAA,CAAA,IAAA,GAEzB,SAASA,IACtB,MACE,CADF,AACE,EAAA,EAAA,GAAA,EAACC,EADH,AACGA,uBAAuB,CAAA,CACtBC,OAAQ,IACRC,QAAQ,iCAGd","ignoreList":[0]}},
+    {"offset": {"line": 0, "column": 524}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 529}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 557}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}
