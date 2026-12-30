@@ -30,11 +30,11 @@ export function WhatsappButton({ href }: { href: string }) {
       <WhatsappLink
         placement="flutuante"
         href={href}
-        aria-label="Tirar uma dúvida pelo WhatsApp"
+        aria-label="Falar no WhatsApp"
         className="flex h-13 items-center gap-2.5 rounded-full bg-ink px-3 font-semibold text-white shadow-lg ring-2 ring-white outline-none hover:bg-[#2a2a2a] focus-visible:ring-4 focus-visible:ring-tint sm:px-5"
       >
         <WhatsappIcon className="size-7 text-[#25d366]" />
-        <span className="max-sm:hidden">Tirar uma dúvida</span>
+        <span className="max-sm:hidden">Falar no WhatsApp</span>
       </WhatsappLink>
     </aside>
   );

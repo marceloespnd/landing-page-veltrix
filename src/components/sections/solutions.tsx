@@ -3,25 +3,23 @@ import { GlassSection, glassTile, glassTileLink } from "@/components/ui/glass";
 import { solutions } from "@/content/home";
 import { cn } from "@/lib/utils";
 
-/** Peças largas do mosaico: fecham as três linhas de quatro colunas. */
-const wide = new Set([0, 5, 6, 7]);
-
 export function Solutions() {
   return (
     <GlassSection tone="white" id="solucoes">
       <div className="shell">
         <h2 className="max-w-3xl section-title">
-          Do primeiro link na bio ao sistema da empresa
+          O que o seu negócio precisa agora?
         </h2>
-        <ul className="mt-10 grid gap-3 sm:grid-cols-2 sm:gap-4 lg:mt-14 lg:grid-cols-4">
-          {solutions.map(({ icon: Icon, name, text, cta }, i) => (
+        <ul className="mt-10 grid gap-3 sm:grid-cols-2 sm:gap-4 lg:mt-14 lg:grid-cols-6">
+          {solutions.map(({ id, icon: Icon, name, text, cta }) => (
             <li
-              key={name}
+              key={id}
+              id={id}
               className={cn(
                 glassTile,
                 glassTileLink,
-                "flex flex-col",
-                wide.has(i) ? "[--edge:1] lg:col-span-2" : "[--edge:0.4]",
+                // Cinco cards: três na primeira linha e dois na segunda.
+                "flex flex-col [--edge:0.6] sm:max-lg:last:col-span-2 lg:col-span-2 lg:nth-[n+4]:col-span-3",
               )}
             >
               <Icon
@@ -29,10 +27,8 @@ export function Solutions() {
                 strokeWidth={1.75}
                 className="mb-6 size-8 shrink-0 text-brand"
               />
-              <h3 className="mt-auto text-2xl leading-tight font-semibold">
-                {name}
-              </h3>
-              <p className="mt-2 max-w-[32rem] text-(--soft)">{text}</p>
+              <h3 className="text-2xl leading-tight font-semibold">{name}</h3>
+              <p className="mt-2 mb-auto max-w-[32rem] text-(--soft)">{text}</p>
               <ProjectLink project={name}>{cta}</ProjectLink>
             </li>
           ))}

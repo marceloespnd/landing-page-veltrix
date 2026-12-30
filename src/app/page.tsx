@@ -8,7 +8,7 @@ import { Hero } from "@/components/sections/hero";
 import { Process } from "@/components/sections/process";
 import { Solutions } from "@/components/sections/solutions";
 import { site } from "@/content/site";
-import { doubtMessage, whatsappUrl } from "@/lib/briefing";
+import { chatMessage, whatsappUrl } from "@/lib/briefing";
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -44,7 +44,7 @@ export default function Home() {
         <Contact />
       </main>
       {site.whatsapp && (
-        <WhatsappButton href={whatsappUrl(site.whatsapp, doubtMessage)} />
+        <WhatsappButton href={whatsappUrl(site.whatsapp, chatMessage)} />
       )}
       <Footer />
     </>

@@ -1,7 +1,7 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
 import { version } from "../package.json";
-import { faq } from "../src/content/home";
+import { faq, solutions } from "../src/content/home";
 
 test("carrega sem erros e sem rolagem lateral", async ({ page }) => {
   const errors: string[] = [];
@@ -37,37 +37,68 @@ test("o menu leva à seção escolhida", async ({ page, isMobile }) => {
   if (isMobile) await expect(page.locator("#menu-celular")).toBeHidden();
 });
 
-test("os exemplos do topo trocam pelo teclado", async ({ page }) => {
+test("a flecha de Soluções abre e fecha a lista de serviços", async ({
+  page,
+  isMobile,
+}) => {
   await page.goto("/");
-  await page.getByRole("tab", { name: "Cardápio digital" }).focus();
-  await page.keyboard.press("ArrowRight");
-  await page.keyboard.press("Enter");
-  await expect(
-    page.getByRole("img", { name: /portal de imóveis/ }),
-  ).toBeVisible();
+  if (isMobile) await page.getByRole("button", { name: "Abrir menu" }).click();
+  const arrow = page.getByRole("button", { name: "Lista de serviços" });
+  const list = isMobile
+    ? page.locator("#servicos-celular")
+    : page.getByRole("dialog", { name: "Serviços" });
+
+  await expect(list).toBeHidden();
+  await arrow.click();
+  await expect(list.getByRole("link")).toHaveText(solutions.map((s) => s.name));
+  const { violations } = await new AxeBuilder({ page })
+    .include(isMobile ? "#menu-celular" : "[role=dialog]")
+    .analyze();
+  expect(violations.map((v) => v.id)).toEqual([]);
+  await arrow.click();
+  await expect(list).toBeHidden();
+
+  await arrow.click();
+  await list.getByRole("link", { name: "Cardápio digital" }).click();
+  await expect(list).toBeHidden();
+  await expect(page.locator("#solucao-cardapio-digital")).toBeInViewport();
 });
 
-test("cada serviço do topo mostra o seu exemplo", async ({ page }) => {
-  await page.goto("/");
-  const tabs = page.getByRole("tab");
-  await expect(tabs).toHaveCount(6);
-  const seen = new Set<string | null>();
-  for (const tab of await tabs.all()) {
-    await tab.click();
-    await expect(tab).toHaveAttribute("aria-selected", "true");
-    const example = page
-      .getByRole("tabpanel", { name: await tab.innerText() })
-      .locator("[role=img]");
-    await expect(example).toBeVisible();
-    seen.add(await example.getAttribute("aria-label"));
-  }
-  expect(seen.size).toBe(6);
+test("os exemplos do topo têm nome e só trocam por escolha", async ({
+  page,
+}) => {
+  await page.clock.install();
+  await page.goto("/", { waitUntil: "networkidle" });
+  const example = page.locator("#inicio [role=img]:visible");
+  const tab = (name: string) => page.getByRole("tab", { name, exact: true });
 
-  // Todos na mesma linha, em qualquer tamanho de tela.
-  const tops = await tabs.evaluateAll((els) =>
-    els.map((el) => Math.round(el.getBoundingClientRect().top)),
+  // Nada muda sozinho.
+  await page.clock.runFor(15000);
+  await expect(example).toHaveAttribute("aria-label", /cardápio digital/);
+  await expect(tab("Cardápio digital")).toHaveAttribute(
+    "aria-selected",
+    "true",
   );
-  expect(new Set(tops).size).toBe(1);
+
+  await tab("Página para anúncios").click();
+  // O escolhido continua branco mesmo com o mouse em cima.
+  await expect(tab("Página para anúncios")).toHaveCSS(
+    "background-color",
+    "rgb(255, 255, 255)",
+  );
+  await expect(example).toHaveCount(1);
+  await expect(example).toHaveAttribute("aria-label", /curso de confeitaria/);
+
+  // Pelo teclado, as setas passam de um exemplo ao outro.
+  await page.keyboard.press("ArrowRight");
+  await expect(tab("Site renovado")).toBeFocused();
+  await expect(example).toHaveAttribute("aria-label", /oficina antes e depois/);
+  await page.keyboard.press("ArrowRight");
+  await expect(tab("Landing page")).toBeFocused();
+  await expect(example).toHaveAttribute("aria-label", /pet shop/);
+  await page.keyboard.press("ArrowRight");
+  await expect(tab("Chatbot")).toBeFocused();
+  await expect(example).toHaveAttribute("aria-label", /chatbot/);
 });
 
 test("as dúvidas abrem ao clicar", async ({ page }) => {
@@ -100,7 +131,7 @@ test("os campos continuam claros no modo escuro do aparelho", async ({
 }) => {
   await page.emulateMedia({ colorScheme: "dark" });
   await page.goto("/");
-  for (const id of ["#nome", "#objetivo"]) {
+  for (const id of ["#nome", "#negocio"]) {
     await expect(page.locator(id)).toHaveCSS(
       "background-color",
       "rgb(255, 255, 255)",

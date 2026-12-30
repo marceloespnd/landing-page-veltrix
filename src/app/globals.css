@@ -7,7 +7,7 @@
 
 /* Identidade Veltrix: azul e preto do logo, com um tom claro do azul de apoio. */
 :root {
-  --brand: #0040fb;
+  --brand: #1251fd;
   --ink: #0a0a0a;
   --tint: #dbe4ff;
 
@@ -28,7 +28,7 @@
   --destructive: #b3202a;
   --border: #d9dfec;
   --input: #7d8699;
-  --ring: #0040fb;
+  --ring: #1251fd;
   --radius: 0.75rem;
 }
 
