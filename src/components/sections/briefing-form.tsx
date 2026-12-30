@@ -5,7 +5,6 @@ import { WhatsappIcon } from "@/components/layout/whatsapp-icon";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
-import { Textarea } from "@/components/ui/textarea";
 import { projectTypes } from "@/content/home";
 import { track } from "@/lib/analytics";
 import { briefingMessage, whatsappUrl } from "@/lib/briefing";
@@ -52,8 +51,6 @@ export function BriefingForm({ whatsapp }: { whatsapp: string }) {
       name: get("nome"),
       business: get("negocio"),
       project: get("projeto"),
-      goal: get("objetivo"),
-      deadline: get("prazo"),
     });
     window.open(whatsappUrl(whatsapp, text), "_blank", "noopener");
     track("abrir_whatsapp_formulario", { projeto: get("projeto") });
@@ -68,8 +65,8 @@ export function BriefingForm({ whatsapp }: { whatsapp: string }) {
       onSubmit={onSubmit}
       onFocus={onStart}
       onChange={onEdit}
-      aria-label="Levantamento de requisitos"
-      className="grid gap-6 rounded-[20px] border border-brand/28 bg-card p-5 text-card-foreground shadow-[0_20px_44px_-28px_rgb(0_64_251/0.35)] [--ring:var(--brand)] sm:grid-cols-2 sm:p-8"
+      aria-label="Pedido de orçamento"
+      className="grid content-start gap-6 rounded-[20px] border border-brand/28 bg-card p-5 text-card-foreground shadow-[0_20px_44px_-28px_rgb(0_64_251/0.35)] [--ring:var(--brand)] sm:grid-cols-2 sm:p-8"
     >
       <div className="grid content-start gap-2">
         <Label htmlFor="nome" className="text-base">
@@ -98,7 +95,7 @@ export function BriefingForm({ whatsapp }: { whatsapp: string }) {
         />
       </div>
       <fieldset className="sm:col-span-2">
-        <legend className="mb-3 font-medium">O que você quer criar?</legend>
+        <legend className="mb-3 font-medium">O que você precisa?</legend>
         <div className="flex flex-wrap gap-2">
           {projectTypes.map((type) => (
             <label
@@ -117,25 +114,6 @@ export function BriefingForm({ whatsapp }: { whatsapp: string }) {
           ))}
         </div>
       </fieldset>
-      <div className="grid gap-2 sm:col-span-2">
-        <Label htmlFor="objetivo" className="text-base">
-          O que o projeto precisa resolver? (opcional)
-        </Label>
-        <Textarea
-          id="objetivo"
-          name="objetivo"
-          maxLength={800}
-          rows={4}
-          placeholder="Ex.: receber pedidos pelo celular sem depender de aplicativo"
-          className="min-h-28 bg-white p-3.5 text-base placeholder:text-muted-foreground md:text-base"
-        />
-      </div>
-      <div className="grid gap-2 sm:col-span-2">
-        <Label htmlFor="prazo" className="text-base">
-          Para quando? (opcional)
-        </Label>
-        <Input id="prazo" name="prazo" className={field} />
-      </div>
       <div className="sm:col-span-2">
         <Button type="submit" size="xl" className="h-12 max-sm:w-full">
           <WhatsappIcon /> Continuar no WhatsApp

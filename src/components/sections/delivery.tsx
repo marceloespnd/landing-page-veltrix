@@ -13,13 +13,10 @@ export function Delivery() {
             "flex flex-col justify-end [--edge:1] lg:p-8",
           )}
         >
-          <h2 className="section-title">
-            Quem encontra o erro somos nós, não o seu cliente
-          </h2>
+          <h2 className="section-title">Testado antes de o seu cliente ver</h2>
           <p className="mt-5 max-w-[34rem] text-lg">
-            Cada projeto sai com testes automatizados. Eles abrem a página,
-            clicam e preenchem como uma pessoa faria, e rodam de novo a cada
-            alteração.
+            Conferimos cada botão, formulário e tela no celular e no computador
+            antes de publicar. Esta página passa pela mesma conferência.
           </p>
         </div>
         <ul className="grid gap-3 sm:grid-cols-2 sm:gap-4">

@@ -1,4 +1,4 @@
-/* Exemplos de landing page, modernização e materiais publicitários. */
+/* Exemplos de landing page, modernização, chatbot e materiais publicitários. */
 
 function Cake({ className }: { className?: string }) {
   return (
@@ -163,6 +163,151 @@ export function RedesignPhone() {
       <div className="mt-[0.4em] mb-[0.8em] rounded-[0.6em] bg-[#ffc21a] py-[0.8em] text-center font-bold text-[#1d2329]">
         Agendar
       </div>
+    </div>
+  );
+}
+
+function Dog({ className }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 200 200" className={className}>
+      <path d="M38 200c0-44 24-66 62-66s62 22 62 66z" fill="#c98548" />
+      <path d="M76 200c0-30 8-48 24-48s24 18 24 48z" fill="#fff4e3" />
+      <path d="M50 60C22 54 14 82 20 112c4 18 24 18 30 2z" fill="#8a5227" />
+      <path d="M150 60c28-6 36 22 30 52-4 18-24 18-30 2z" fill="#8a5227" />
+      <path
+        d="M100 28c38 0 56 26 56 58 0 36-24 58-56 58s-56-22-56-58c0-32 18-58 56-58z"
+        fill="#dc9a5b"
+      />
+      <path
+        d="M100 28c8 0 12 24 14 44 18 4 28 18 28 34 0 24-20 38-42 38s-42-14-42-38c0-16 10-30 28-34 2-20 6-44 14-44z"
+        fill="#fff4e3"
+      />
+      <g fill="#2b1a10">
+        <circle cx="74" cy="80" r="8" />
+        <circle cx="126" cy="80" r="8" />
+        <path d="M84 98c0-8 32-8 32 0 0 9-10 14-16 14s-16-5-16-14z" />
+      </g>
+      <g fill="#fff">
+        <circle cx="77" cy="77" r="3" />
+        <circle cx="129" cy="77" r="3" />
+      </g>
+      <path d="M90 121h20v10c0 14-20 14-20 0z" fill="#f0707c" />
+      <path
+        d="M100 110v8c-4 8-16 8-20 1M100 118c4 8 16 8 20 1"
+        fill="none"
+        stroke="#2b1a10"
+        strokeWidth="4"
+        strokeLinecap="round"
+      />
+      <path d="M56 142c26 16 62 16 88 0v13c-26 16-62 16-88 0z" fill="#e8472f" />
+      <circle cx="100" cy="166" r="9" fill="#ffc93c" />
+    </svg>
+  );
+}
+
+export function PetDesktop() {
+  return (
+    <div className="flex h-full flex-col bg-[#bfeee0] text-[#0d3b3a]">
+      <b className="px-[1.4em] pt-[1em] font-heading text-[1.5em]">
+        Pet Jardim
+      </b>
+      <div className="relative flex-1 overflow-hidden px-[2em]">
+        <p className="mt-[0.6em] w-[7.5em] font-heading text-[2.7em] leading-none font-bold">
+          Banho e tosa sem sair de casa
+        </p>
+        <p className="mt-[1.1em] w-[16em] text-[1.1em]">
+          Buscamos o seu cachorro e devolvemos limpo e seco.
+        </p>
+        <span className="mt-[1.3em] inline-block rounded-[0.6em] bg-[#e8472f] px-[1.2em] py-[0.7em] font-bold text-white">
+          Agendar banho
+        </span>
+        <Dog className="absolute right-[8.4em] bottom-0 w-[15em]" />
+      </div>
+      <div className="flex gap-[2em] bg-[#0d3b3a] px-[2em] py-[1.4em] text-white">
+        <b>1. Escolha o dia</b>
+        <b>2. Nós buscamos</b>
+        <b>3. Volta limpo</b>
+      </div>
+    </div>
+  );
+}
+
+export function PetPhone() {
+  return (
+    <div className="flex h-full flex-col bg-[#bfeee0] pt-[1.8em] text-[#0d3b3a]">
+      <b className="px-[0.55em] font-heading text-[1.8em] leading-none">
+        Banho e tosa sem sair de casa
+      </b>
+      <Dog className="mx-auto mt-auto w-[10em]" />
+      <div className="bg-[#0d3b3a] p-[0.8em] text-center text-white">
+        <b>Buscamos e levamos</b>
+        <div className="mt-[0.7em] rounded-[0.6em] bg-[#e8472f] py-[0.8em] font-bold">
+          Agendar banho
+        </div>
+      </div>
+    </div>
+  );
+}
+
+const chat = [
+  ["bot", "Olá! Como posso ajudar?"],
+  ["cliente", "Quero marcar uma consulta"],
+  ["bot", "Tenho terça às 14h ou quinta às 9h."],
+  ["cliente", "Terça às 14h"],
+  ["bot", "Pronto, consulta marcada!"],
+] as const;
+
+function Chat() {
+  return (
+    <div className="flex flex-1 flex-col justify-evenly px-[1em] py-[0.6em]">
+      {chat.map(([who, text]) => (
+        <span
+          key={text}
+          className={
+            who === "bot"
+              ? "mr-[1.6em] self-start rounded-[0.9em] rounded-bl-none bg-white px-[0.9em] py-[0.6em]"
+              : "ml-[1.6em] self-end rounded-[0.9em] rounded-br-none bg-[#5a2a82] px-[0.9em] py-[0.6em] text-white"
+          }
+        >
+          {text}
+        </span>
+      ))}
+    </div>
+  );
+}
+
+export function ChatbotDesktop() {
+  return (
+    <div className="flex h-full bg-[#ffd9a0] text-[#34134f]">
+      <div className="flex w-[40%] flex-col px-[2em] pt-[1em]">
+        <b className="font-heading text-[1.5em]">Clínica Vila Nova</b>
+        <p className="mt-[1.4em] font-heading text-[2.7em] leading-none font-bold">
+          Marque sua consulta pelo chat
+        </p>
+        <p className="mt-[1.1em] text-[1.1em]">
+          Respostas automáticas a qualquer hora.
+        </p>
+      </div>
+      <div className="my-[1.6em] flex w-[37%] flex-col overflow-hidden rounded-[1em] bg-[#f3eaf9]">
+        <b className="bg-[#34134f] px-[1em] py-[0.9em] text-white">
+          Assistente virtual
+        </b>
+        <Chat />
+        <span className="m-[1em] mt-0 rounded-[0.6em] bg-white px-[0.9em] py-[0.7em] text-[#6a5a78]">
+          Escreva sua mensagem
+        </span>
+      </div>
+    </div>
+  );
+}
+
+export function ChatbotPhone() {
+  return (
+    <div className="flex h-full flex-col bg-[#f3eaf9] text-[#34134f]">
+      <b className="bg-[#34134f] px-[1em] pt-[1.8em] pb-[0.8em] text-white">
+        Assistente virtual
+      </b>
+      <Chat />
     </div>
   );
 }

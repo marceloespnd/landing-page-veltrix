@@ -1,4 +1,5 @@
 import { ArrowRight } from "lucide-react";
+import { ProposalLink } from "@/components/layout/proposal-link";
 import { buttonVariants } from "@/components/ui/button";
 import { GlassSection, glassTile } from "@/components/ui/glass";
 import { steps } from "@/content/home";
@@ -27,15 +28,15 @@ export function Process() {
             </li>
           ))}
         </ol>
-        <a
-          href="#contato"
+        <ProposalLink
+          placement="processo"
           className={buttonVariants({
             size: "xl",
             className: "mt-10",
           })}
         >
-          Receber minha proposta <ArrowRight aria-hidden="true" />
-        </a>
+          Pedir orçamento no WhatsApp <ArrowRight aria-hidden="true" />
+        </ProposalLink>
       </div>
     </GlassSection>
   );

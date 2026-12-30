@@ -1,8 +1,5 @@
 import {
-  Building2,
-  Layers,
-  LayoutDashboard,
-  Megaphone,
+  MessagesSquare,
   PanelsTopLeft,
   RefreshCw,
   Store,
@@ -11,58 +8,47 @@ import {
 } from "lucide-react";
 
 export const solutions: {
+  /** Âncora do card na página, usada pelo menu do topo. */
+  id: string;
   icon: LucideIcon;
   name: string;
   text: string;
   cta: string;
 }[] = [
   {
+    id: "solucao-landing-page",
     icon: PanelsTopLeft,
-    name: "Landing page",
-    cta: "Quero uma landing page",
-    text: "Uma página com um só objetivo: transformar quem chega do anúncio ou do Instagram em contato.",
+    name: "Página para anúncios e Instagram",
+    cta: "Quero uma página",
+    text: "Uma página só, com sua oferta, suas fotos e o botão do WhatsApp.",
   },
   {
+    id: "solucao-site-institucional",
     icon: Store,
-    name: "Site institucional",
-    cta: "Quero um site institucional",
-    text: "Quem você é, o que oferece e como falar com você, em um endereço próprio que aparece no Google.",
+    name: "Site do seu negócio",
+    cta: "Quero um site",
+    text: "Serviços, fotos, endereço e horário em um endereço só seu, preparado para o Google encontrar.",
   },
   {
+    id: "solucao-modernizacao",
     icon: RefreshCw,
     name: "Modernização de sites",
     cta: "Quero modernizar meu site",
     text: "Seu site atual com visual novo, mais rápido e fácil de usar no celular.",
   },
   {
-    icon: Megaphone,
-    name: "Materiais publicitários",
-    cta: "Quero materiais publicitários",
-    text: "Posts, cartazes e cartões com a mesma identidade do seu site.",
-  },
-  {
+    id: "solucao-cardapio-digital",
     icon: Utensils,
     name: "Cardápio digital",
     cta: "Quero um cardápio digital",
     text: "Pratos, fotos e preços no celular do cliente, abertos por link ou QR Code.",
   },
   {
-    icon: Building2,
-    name: "Portal imobiliário",
-    cta: "Quero um portal imobiliário",
-    text: "Imóveis com busca por bairro, preço e número de quartos, e contato direto com o corretor.",
-  },
-  {
-    icon: LayoutDashboard,
-    name: "Painel e sistema administrativo",
-    cta: "Quero um sistema administrativo",
-    text: "Pedidos, clientes e números da operação em um só lugar, no lugar de planilhas soltas.",
-  },
-  {
-    icon: Layers,
-    name: "Aplicação SaaS",
-    cta: "Quero criar uma aplicação SaaS",
-    text: "Sua ideia de software por assinatura, da primeira versão até os primeiros usuários.",
+    id: "solucao-chatbot",
+    icon: MessagesSquare,
+    name: "Chatbot",
+    cta: "Quero um chatbot",
+    text: "Responde às dúvidas mais comuns e encaminha pedidos quando você não pode atender.",
   },
 ];
 
@@ -77,8 +63,8 @@ export const checks = [
 
 export const steps = [
   {
-    name: "Levantamento",
-    text: "Você conta o que precisa pelo formulário. Tiramos as dúvidas pelo WhatsApp.",
+    name: "Conversa",
+    text: "Você conta o que precisa pelo WhatsApp. Fazemos poucas perguntas para entender o seu negócio.",
   },
   {
     name: "Proposta",
@@ -97,15 +83,15 @@ export const steps = [
 export const faq = [
   {
     q: "Quanto custa?",
-    a: "Depende do tamanho do projeto. Depois do levantamento você recebe uma proposta com o valor fechado, antes de assumir qualquer compromisso.",
+    a: "Depende do tamanho do projeto. Depois da conversa você recebe uma proposta com o valor fechado, antes de assumir qualquer compromisso.",
   },
   {
     q: "Em quanto tempo fica pronto?",
-    a: "O prazo vai escrito na proposta. Uma landing page é bem mais rápida que um sistema com login e cadastro, e ter textos e fotos em mãos acelera bastante.",
+    a: "O prazo vai escrito na proposta. Uma página simples é bem mais rápida que um site completo, e ter textos e fotos em mãos acelera bastante.",
   },
   {
     q: "Preciso ter textos, fotos e logotipo?",
-    a: "Ajuda, mas não impede de começar. No levantamento vemos o que você já tem e o que precisa ser produzido.",
+    a: "Ajuda, mas não impede de começar. Na conversa vemos o que você já tem e o que precisa ser produzido.",
   },
   {
     q: "E o domínio e a hospedagem?",
@@ -113,7 +99,7 @@ export const faq = [
   },
   {
     q: "Posso começar pequeno e crescer depois?",
-    a: "Pode. As páginas são feitas com componentes reaproveitáveis, então dá para começar com uma landing page e acrescentar novas partes depois.",
+    a: "Pode. As páginas são feitas com componentes reaproveitáveis, então dá para começar com uma página só e acrescentar novas partes depois.",
   },
 ];
 
